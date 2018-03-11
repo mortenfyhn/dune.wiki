@@ -3,9 +3,16 @@ Welcome to Morten's smaller DUNE wiki!
 # Building
 1. Clone this repo somewhere.
 2. Create a build directory somewhere.
-3. Run `cmake <path to dune>` from the build dir.
+3. Run `cmake <path to dune source>` from the build dir.
     * Add `-G Ninja` if you want to use [Ninja](https://ninja-build.org/) (it's a bit faster).
     * Add `-DTESTS=1` if you want to build the tests as well.
     * Add `-DDEBUG=1` if you want to build with debug symbols.
     * Add `-DCMAKE_EXPORT_COMPILE_COMMANDS=ON` to create a `compile_commands.json` file for e.g. `clang-tidy`.
 4. Build by runnig `make` (or `ninja`) from the build dir.
+
+# Linting
+1. Install [clang-tidy](http://clang.llvm.org/extra/clang-tidy/): `sudo apt install clang-tidy`.
+1. Run `cmake -DCMAKE_EXPORT_COMPILE_COMMANDS=ON` in the build dir.
+2. Build the project.
+3. Lint entire project: `run-clang-tidy-3.8.py` (or whatever version is installed) in the build dir.
+5. Lint specific files: `clang-tidy -p <path to build dir> <files>` in the source dir.
