@@ -10,9 +10,14 @@ Welcome to Morten's smaller DUNE wiki!
     * Add `-DCMAKE_EXPORT_COMPILE_COMMANDS=ON` to create a `compile_commands.json` file for e.g. `clang-tidy`.
 4. Build by runnig `make` (or `ninja`) from the build dir.
 
-# Linting
+# Static analysis
 1. Install [clang-tidy](http://clang.llvm.org/extra/clang-tidy/): `sudo apt install clang-tidy`.
 1. Run `cmake -DCMAKE_EXPORT_COMPILE_COMMANDS=ON` in the build dir.
 2. Build the project.
 3. Lint entire project: `run-clang-tidy-3.8.py` (or whatever version is installed) in the build dir.
 5. Lint specific files: `clang-tidy -p <path to build dir> <files>` in the source dir.
+
+# Automatic formatting
+1. Install [clang-format](https://clang.llvm.org/docs/ClangFormat.html): `sudo apt install clang-format`.
+2. Integrate it with your editor.
+    * For Sublime Text, [this package](https://packagecontrol.io/packages/Clang%20Format) and [this config file](https://github.com/mortenfyhn/dotfiles/blob/master/sublime/clang_format_custom.sublime-settings) might be useful.
