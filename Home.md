@@ -1,4 +1,4 @@
-Welcome to Morten's smaller DUNE wiki!
+Welcome to Morten's single-page DUNE wiki!
 
 # Building
 1. Clone this repo somewhere.
