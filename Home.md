@@ -8,6 +8,7 @@ Welcome to Morten's smaller DUNE wiki!
     * Add `-DTESTS=1` if you want to build the tests as well.
     * Add `-DDEBUG=1` if you want to build with debug symbols.
     * Add `-DCMAKE_EXPORT_COMPILE_COMMANDS=ON` to create a `compile_commands.json` file for e.g. `clang-tidy`.
+    * Example: `cmake ../dune -G Ninja -DTESTS=1`.
 4. Build by runnig `make` (or `ninja`) from the build dir.
 
 # Static analysis
