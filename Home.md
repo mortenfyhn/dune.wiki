@@ -23,3 +23,22 @@ Welcome to Morten's smaller DUNE wiki!
     * For a newer version try e.g. `sudo apt install clang-format-5.0`.
 2. Integrate it with your editor.
     * For Sublime Text, [this package](https://packagecontrol.io/packages/Clang%20Format) and [this config file](https://github.com/mortenfyhn/dotfiles/blob/master/sublime/clang_format_custom.sublime-settings) might be useful.
+3. [Optional] Add a `.clang-format` file to the repo itself. The one below is pretty similar to the [DUNE style guide](https://github.com/LSTS/dune/wiki/Style-Guide).
+```yaml
+---
+BasedOnStyle:  LLVM
+AllowShortFunctionsOnASingleLine: Inline
+AlwaysBreakAfterReturnType: AllDefinitions
+BinPackArguments: false
+BinPackParameters: false
+BreakBeforeBraces: Allman
+BreakConstructorInitializers: AfterColon
+ColumnLimit: 80
+ConstructorInitializerIndentWidth: 2
+Cpp11BracedListStyle: false
+IndentCaseLabels: true
+NamespaceIndentation: All
+PointerAlignment: Left
+SpacesBeforeTrailingComments: 2
+...
+```
