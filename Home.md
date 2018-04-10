@@ -19,5 +19,6 @@ Welcome to Morten's smaller DUNE wiki!
 
 # Automatic formatting
 1. Install [clang-format](https://clang.llvm.org/docs/ClangFormat.html): `sudo apt install clang-format`.
+    * If you want a newer version, try something like `sudo apt install clang-format-5.0`.
 2. Integrate it with your editor.
     * For Sublime Text, [this package](https://packagecontrol.io/packages/Clang%20Format) and [this config file](https://github.com/mortenfyhn/dotfiles/blob/master/sublime/clang_format_custom.sublime-settings) might be useful.
