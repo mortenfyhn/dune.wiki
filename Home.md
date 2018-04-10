@@ -4,7 +4,7 @@ Welcome to Morten's smaller DUNE wiki!
 1. Clone this repo somewhere.
 2. Create a build directory somewhere.
 3. Run `cmake <path to dune source>` from the build dir.
-    * Add `-G Ninja` if you want to use [Ninja](https://ninja-build.org/) instead of the default [Make](https://www.gnu.org/software/make/). (Ninja is a bit faster, especially for incremental builds).
+    * Add `-G Ninja` if you want to use [Ninja](https://ninja-build.org/) instead of the default [Make](https://www.gnu.org/software/make/). (Ninja is a bit faster, especially for incremental builds.)
     * Add `-DTESTS=1` if you want to build the tests as well.
     * Add `-DDEBUG=1` if you want to build with debug symbols.
     * Add `-DCMAKE_EXPORT_COMPILE_COMMANDS=ON` to create a `compile_commands.json` file for e.g. `clang-tidy`.
