@@ -12,6 +12,7 @@ Welcome to Morten's smaller DUNE wiki!
 
 # Static analysis
 1. Install [clang-tidy](http://clang.llvm.org/extra/clang-tidy/): `sudo apt install clang-tidy`.
+    * For a newer version try e.g. `sudo apt install clang-tidy-5.0`.
 1. Run `cmake -DCMAKE_EXPORT_COMPILE_COMMANDS=ON` in the build dir.
 2. Build the project.
 3. Lint entire project: `run-clang-tidy-3.8.py` (or whatever version is installed) in the build dir.
@@ -19,6 +20,6 @@ Welcome to Morten's smaller DUNE wiki!
 
 # Automatic formatting
 1. Install [clang-format](https://clang.llvm.org/docs/ClangFormat.html): `sudo apt install clang-format`.
-    * If you want a newer version, try something like `sudo apt install clang-format-5.0`.
+    * For a newer version try e.g. `sudo apt install clang-format-5.0`.
 2. Integrate it with your editor.
     * For Sublime Text, [this package](https://packagecontrol.io/packages/Clang%20Format) and [this config file](https://github.com/mortenfyhn/dotfiles/blob/master/sublime/clang_format_custom.sublime-settings) might be useful.
