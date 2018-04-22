@@ -1,15 +1,22 @@
 Welcome to Morten's single-page DUNE wiki!
 
 # Building
-1. Clone this repo somewhere.
-2. Create a build directory somewhere.
-3. Run `cmake <path to dune source>` from the build dir.
-    * Add `-G Ninja` if you want to use [Ninja](https://ninja-build.org/) instead of the default [Make](https://www.gnu.org/software/make/). (Ninja is a bit faster, especially for incremental builds.)
-    * Add `-DTESTS=1` if you want to build the tests as well.
-    * Add `-DDEBUG=1` if you want to build with debug symbols.
-    * Add `-DCMAKE_EXPORT_COMPILE_COMMANDS=ON` to create a `compile_commands.json` file for e.g. `clang-tidy`.
-    * Example: `cmake ../dune -G Ninja -DTESTS=1`.
-4. Build by runnig `make` (or `ninja`) from the build dir.
+These instructions are written to set up the build the way I prefer.
+1. Clone the repo somewhere.
+2. Make a build directory somewhere.
+3. In the build dir:
+   - `ccmake <path to source> -GNinja` to use [Ninja](https://ninja-build.org/) instead of the default [Make](https://www.gnu.org/software/make/).
+   - Hit `[c]` to configure.
+   - Hit `[t]` to enter advanced mode.
+   - Set `CMAKE_CXX_COMPILER` to `/usr/bin/clang++-5.0` to compile with clang.
+   - Set `CMAKE_CXX_FLAGS` to `-fdiagnostics-color=always` to get colorized compilation output with clang.
+   - Enable `CMAKE_EXPORT_COMPILE_COMMANDS` to generate a `compile_commands.json` file for `clang-tidy`.
+   - Enable `DEBUG` if you want to build with debug symbols.
+   - Enable `TESTS` if you want to build tests.
+   - Enable `PROFILE` if you want to build with gprof profiling information.
+   - Hit `[c]` to configure again.
+   - Hit `[g]` to generate and exit `ccmake`.
+   - Run `ninja` to build.
 
 # Static analysis
 1. Install [clang-tidy](http://clang.llvm.org/extra/clang-tidy/): `sudo apt install clang-tidy`.
