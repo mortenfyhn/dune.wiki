@@ -51,3 +51,10 @@ PointerAlignment: Left
 SpacesBeforeTrailingComments: 2
 ...
 ```
+
+# Profiling with Valgrind
+1. `sudo apt install valgrind`
+2. `sudo apt install kcachegrind`
+3. Profile the code by running it with `valgrind --tool=callgrind ./dune <arguments>`.
+4. Open `kcachegrind`.
+5. Open the `callgrind.out.xxxxx` file created by valgrind.
