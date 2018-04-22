@@ -22,7 +22,7 @@ These instructions are written to set up the build the way I prefer.
 # Static analysis
 1. Install [clang-tidy](http://clang.llvm.org/extra/clang-tidy/): `sudo apt install clang-tidy`.
     * For a newer version try e.g. `sudo apt install clang-tidy-5.0`.
-1. Run `cmake -DCMAKE_EXPORT_COMPILE_COMMANDS=ON` in the build dir.
+1. Make sure `CMAKE_EXPORT_COMPILE_COMMANDS` is enabled (see above).
 2. Build the project.
 3. Lint entire project: `run-clang-tidy-3.8.py` (or whatever version is installed) in the build dir.
 5. Lint specific files: `clang-tidy -p <path to build dir> <files>` in the source dir.
