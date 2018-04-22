@@ -58,3 +58,9 @@ SpacesBeforeTrailingComments: 2
 3. Profile the code by running it with `valgrind --tool=callgrind ./dune <arguments>`.
 4. Open `kcachegrind`.
 5. Open the `callgrind.out.xxxxx` file created by valgrind.
+
+# Profiling with gprof
+1. Enable `PROFILING` in the build (see above).
+2. Run `dune` with the stuff you want to profile, this should generate a `gmon.out` file.
+3. Run `gprof dune gmon.out > analysis.txt` (this takes six minutes on my machine).
+4. Open `analysis.txt` to see the results.
