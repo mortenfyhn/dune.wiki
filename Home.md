@@ -9,6 +9,7 @@ These instructions are written to set up the build the way I prefer.
    - Hit `[c]` to configure.
    - Hit `[t]` to enter advanced mode.
    - Set `CMAKE_CXX_COMPILER` to `/usr/bin/clang++-5.0` to compile with clang.
+   - Hit `[c]` to configure again.
    - Set `CMAKE_CXX_FLAGS` to `-fdiagnostics-color=always` to get colorized compilation output with clang.
    - Enable `CMAKE_EXPORT_COMPILE_COMMANDS` to generate a `compile_commands.json` file for `clang-tidy`.
    - Enable `DEBUG` if you want to build with debug symbols.
