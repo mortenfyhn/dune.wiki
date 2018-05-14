@@ -64,4 +64,4 @@ SpacesBeforeTrailingComments: 2
 2. Run `dune` with the stuff you want to profile, this should generate a `gmon.out` file.
 3. Run `gprof dune gmon.out > analysis.txt` (this takes six minutes on my machine).
 4. Open `analysis.txt` to see the results.
-5. Maybe use [this thing](https://github.com/jrfonseca/gprof2dot).
+5. Or create a fancy graph with `cat analysis.txt | python gprof2dot.py | dot -Tpng -o output.png` (needs [this](https://raw.githubusercontent.com/jrfonseca/gprof2dot/master/gprof2dot.py) script).
