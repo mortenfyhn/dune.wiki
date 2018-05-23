@@ -24,7 +24,7 @@ These instructions are written to set up the build the way I prefer.
     * For a newer version try e.g. `sudo apt install clang-tidy-5.0`.
 1. Make sure `CMAKE_EXPORT_COMPILE_COMMANDS` is enabled (see above).
 2. Build the project.
-3. Lint entire project: `run-clang-tidy-3.8.py` (or whatever version is installed) in the build dir.
+3. Lint entire project: `run-clang-tidy-3.8.py` (or whatever version is installed) in the build dir. (You may need to `sudo apt install python-yaml`.)
 5. Lint specific files: `clang-tidy -p <path to build dir> <files>` in the source dir.
 
 # Automatic formatting
