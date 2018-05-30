@@ -1,5 +1,3 @@
-Welcome to Morten's single-page DUNE wiki!
-
 # Building
 These instructions are written to set up the build the way I prefer.
 1. Clone the repo somewhere.
