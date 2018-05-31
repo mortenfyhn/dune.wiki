@@ -1,4 +1,6 @@
-# Building
+# Morten's single-page DUNE wiki
+
+## Building
 These instructions are written to set up the build the way I prefer.
 1. Clone the repo somewhere.
 2. Make a build directory somewhere.
@@ -17,7 +19,7 @@ These instructions are written to set up the build the way I prefer.
    - Hit `[g]` to generate and exit `ccmake`.
    - Run `ninja` to build.
 
-# Static analysis
+## Static analysis
 1. Install [clang-tidy](http://clang.llvm.org/extra/clang-tidy/): `sudo apt install clang-tidy`.
     * For a newer version try e.g. `sudo apt install clang-tidy-5.0`.
 1. Make sure `CMAKE_EXPORT_COMPILE_COMMANDS` is enabled (see above).
@@ -25,7 +27,7 @@ These instructions are written to set up the build the way I prefer.
 3. Lint entire project: `run-clang-tidy.py` (or whatever version is installed) in the build dir. (You may need to `sudo apt install python-yaml`.)
 5. Lint specific files: `clang-tidy -p <path to build dir> <files>` in the source dir (make sure not to have any code changes since last build).
 
-# Automatic formatting
+## Automatic formatting
 1. Install [clang-format](https://clang.llvm.org/docs/ClangFormat.html): `sudo apt install clang-format`.
     * For a newer version try e.g. `sudo apt install clang-format-5.0`.
 2. Integrate it with your editor.
@@ -50,14 +52,14 @@ SpacesBeforeTrailingComments: 2
 ...
 ```
 
-# Profiling with Valgrind
+## Profiling with Valgrind
 1. `sudo apt install valgrind`
 2. `sudo apt install kcachegrind`
 3. Profile the code by running it with `valgrind --tool=callgrind ./dune <arguments>`.
 4. Open `kcachegrind`.
 5. Open the `callgrind.out.xxxxx` file created by valgrind.
 
-# Profiling with gprof
+## Profiling with gprof
 1. Enable `PROFILING` in the build (see above).
 2. Run `dune` with the stuff you want to profile, this should generate a `gmon.out` file.
 3. Run `gprof dune gmon.out > analysis.txt` (this takes six minutes on my machine).
