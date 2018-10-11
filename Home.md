@@ -65,4 +65,4 @@ SpacesBeforeTrailingComments: 2
 3. Run `gprof dune gmon.out > analysis.txt` (this takes six minutes on my machine).
 4. Open `analysis.txt` to see the results.
 5. Or create a fancy graph with `cat analysis.txt | gprof2dot | dot -Tpng -o output.png` (needs [this](https://raw.githubusercontent.com/jrfonseca/gprof2dot/master/gprof2dot.py) script).
-  * Requires `pip install gprof2dot --user`.
+    * Requires `pip install gprof2dot --user`.
